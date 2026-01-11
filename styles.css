@@ -1,0 +1,495 @@
+:root {
+  --background: #000;
+  --text-color: aqua;
+}
+
+body {
+  background-color: var(--background);
+}
+html {
+  scroll-behavior: smooth;
+}
+
+.navbar {
+  gap: 24px;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+}
+
+.navbar .logo {
+  font-size: 30px;
+  color: #3B3B3B;
+  text-decoration: none;
+}
+
+.navmenu {
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  display: flex;
+  list-style-type: none;
+  gap: 120px;
+  margin: 0;
+  padding: 0;
+}
+
+.navmenu a {
+  display: inline-block;
+  color: var(--white-color);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  padding: 10px 20px;
+  border-radius: 25px;
+}
+
+.navmenu a:hover {
+  background-color: var(--secondary-color);
+  color: var(--dark-color);
+  transition: 0.3s ease;
+}
+
+.home-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.home-section h1 {
+  color: white;
+  font-size: 20px;
+  margin-left: 100px;
+}
+
+.right {
+  color: white;
+  font-size: 20px;
+  font-weight: 400;
+  margin-right: 100px;
+}
+
+.center-text {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 350px;
+}
+
+.big {
+  font-family: "Oswald", sans-serif;
+  font-size: 220px;
+  font-weight: 1000;
+  color: white;
+  letter-spacing: -2px;
+  margin: 0;
+  line-height: 1;
+}
+
+.script {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -20%) rotate(-10deg) skewX(-5deg);
+  font-family: "Caveat", cursive;
+  font-size: 130px;
+  color: #3B3B3B;
+  font-weight: 900;
+  z-index: 2;
+  text-shadow: 5px 5px 15px rgba(0, 0, 0, 0.7);
+}
+
+.pill-container {
+  margin-top: 70px;
+  display: flex;
+  justify-content: center;
+}
+
+.pill-text {
+  color: white;
+  font-family: "poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid white;
+  border-radius: 50px;
+  padding: 10px 30px;
+  display: inline-block;
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+.about-section {
+  color: white;
+  padding: 200px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-text-wrapper {
+  position: relative;
+  margin-bottom: 50px;
+  display: inline-block;
+}
+
+.big-hello {
+  font-family: "Oswald", sans-serif;
+  font-size: 150px;
+  font-weight: 700;
+  letter-spacing: -5px;
+  margin: 0;
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+.script-name {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -10%) rotate(-12deg);
+  font-family: "Dancing Script", cursive;
+  font-size: 80px;
+  color: #3B3B3B;
+  margin: 0;
+  white-space: nowrap;
+  text-shadow: 5px 5px 15px rgba(0, 0, 0, 0.7);
+  z-index: 2;
+}
+
+.description-container {
+  width: 470px;
+  margin: 40px auto 0 auto;
+  display: block;
+}
+
+.about-description {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  color: white;
+  font-size: 21px;
+  line-height: 1.6;
+  text-align: left;
+  margin-bottom: 20px;
+  display: block;
+}
+
+.about-content-wrapper {
+  display: flex;
+  gap: 80px;
+  align-items: center;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.about-text-side {
+  flex: 1;
+  text-align: left;
+}
+
+.about-image-side {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.about-image {
+  width: 100%;
+  max-width: 900px;
+  height: 650px;
+  border-radius: 15px;
+  box-shadow: 0 20px 60px #3B3B3B;
+  object-fit: cover;
+  animation: float 2s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+.skills-section {
+    background-color: #000;
+    color: white;
+    padding: 100px 5%;
+    font-family: 'Inter', sans-serif;
+    position: relative;
+    overflow: hidden;
+}
+
+.skills-header {
+    position: relative;
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.big-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(60px, 10vw, 120px);
+    font-weight: 700;
+    letter-spacing: -3px;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.script-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -10%) rotate(-8deg);
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(40px, 6vw, 80px);
+    color: #ffb400;
+    z-index: 2;
+    text-shadow: 4px 4px 15px rgba(0,0,0,0.8);
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.skill-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 30px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    transition: all 0.4s ease;
+}
+
+.skill-card:hover {
+    background: rgba(255, 255, 255, 0.07);
+    transform: translateY(-10px);
+    border-color: white;
+}
+
+.skill-icon {
+    font-family: 'Oswald', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: rgba(255, 255, 255, 0.2);
+}
+
+.skill-icon.orange {
+  color: white;
+}
+
+.skill-info h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 24px;
+    text-transform: uppercase;
+    margin: 0 0 10px 0;
+}
+
+.skill-info p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #ccc;
+    margin: 0;
+}
+
+/* Dekoracije u uglovima (kao na slici image_c4190b.png) */
+.skills-section::after {
+    content: "";
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 50px;
+    height: 50px;
+    border: 2px solid #ffb400;
+    border-radius: 50%;
+    opacity: 0.2;
+}
+
+/* Stil za tacke */
+.corner-decoration {
+    position: absolute;
+    display: flex;
+    gap: 10px;
+}
+
+.top-left {
+    top: 40px;
+    left: 40px;
+}
+
+.bottom-right {
+    bottom: 40px;
+    right: 40px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-top: 35px;
+}
+
+.dot.orange { background-color: #3B3B3B; }
+.dot.white { background-color: #fff; }
+
+
+.projects-section {
+    background-color: #000;
+    color: white;
+    padding: 100px 10%;
+    font-family: 'Inter', sans-serif;
+}
+
+.projects-header {
+    position: relative;
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.big-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 120px;
+    font-weight: 700;
+    letter-spacing: -3px;
+    margin: 0;
+}
+
+.script-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -10%) rotate(-10deg);
+    font-family: 'Dancing Script', cursive;
+    font-size: 80px;
+    color: #ffb400; /* Narandžasta sa slike */
+    z-index: 2;
+    text-shadow: 4px 4px 15px rgba(0,0,0,0.8);
+}
+
+.projects-modern {
+    background-color: #000;
+    color: white;
+    padding: 100px 5%;
+    font-family: 'Inter', sans-serif;
+}
+
+.projects-header {
+    position: relative;
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.big-title {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(60px, 12vw, 150px);
+    font-weight: 700;
+    letter-spacing: -3px;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.script-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -10%) rotate(-8deg);
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(40px, 8vw, 100px);
+    color: #3B3B3B;
+    z-index: 2;
+    text-shadow: 4px 4px 15px rgba(0,0,0,0.8);
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.project-item {
+    position: relative;
+    border-radius: 40px;
+    overflow: hidden;
+    height: 550px;
+}
+
+.project-img-box {
+    width: 100%;
+    height: 100%;
+}
+
+.project-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.project-item:hover img {
+    transform: scale(1.1);
+}
+
+.project-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.project-meta .category {
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #3B3B3B;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.project-meta h3 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 32px;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.circle-link {
+    width: 60px;
+    height: 60px;
+    border: 1.5px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    transition: all 0.3s ease;
+}
+
+.circle-link:hover {
+    background-color: black;
+    border-color: white;
+    transform: rotate(-45deg);
+}
+
+@media (max-width: 900px) {
+    .projects-container { grid-template-columns: 1fr; }
+    .project-item { height: 400px; }
+}
